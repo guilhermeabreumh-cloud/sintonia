@@ -1,0 +1,15 @@
+{
+  "versaoMinima": "0.1.0",
+  "avisos": [
+    {
+      "id": "boas-vindas-0.2.0",
+      "texto": "Novidade: o Sintonia agora se atualiza sozinho. Quando sair uma versão nova, ela aparece aqui.",
+      "tipo": "info",
+      "versaoMin": "0.2.0",
+      "ate": "2026-12-20T23:59:00-03:00"
+    }
+  ],
+  "opcoes": {
+    "hlsPrimeiro": true
+  }
+}

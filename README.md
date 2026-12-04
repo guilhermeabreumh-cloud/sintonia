@@ -2,10 +2,14 @@
 
 Cliente IPTV para Windows 10/11 (x64): listas M3U (link ou arquivo) e login Xtream Codes, com player baseado no libVLC.
 
-## Download
+## Download e instalação
 
-Baixe o ZIP na página de [Releases](../../releases/latest), extraia e execute `Sintonia\Sintonia.exe`.
-Mantenha a pasta `libvlc` ao lado do executável. Não precisa instalar .NET nem VLC.
+Na página de [Releases](../../releases/latest), baixe **`Sintonia-win-Setup.exe`** e execute. Ele instala
+para o seu usuário (sem pedir administrador), cria os atalhos e abre o app. A partir daí o Sintonia
+**se atualiza sozinho**: quando sair uma versão nova, aparece uma faixa "Atualizar e reiniciar".
+
+Prefere sem instalar? Baixe `Sintonia-win-Portable.zip`, extraia e execute `Sintonia.exe` (também se atualiza).
+Não precisa instalar .NET nem VLC.
 
 ## Primeiro uso
 
@@ -25,3 +29,8 @@ Perfis, favoritos e configurações ficam em `%AppData%\Sintonia` (senhas cripto
 
 O Sintonia é só um reprodutor: não inclui canais, listas ou credenciais. Use apenas conteúdo que você tem direito de acessar.
 O Windows pode avisar que o app é de um editor desconhecido (o executável não é assinado): clique em **Mais informações → Executar assim mesmo**.
+
+## Avisos
+
+O app lê o arquivo [`avisos.json`](avisos.json) deste repositório (ao abrir e a cada 30 min) para mostrar
+recados e saber se há versão mínima. Nada do usuário é enviado; dá para desligar em Configurações → Privacidade.
